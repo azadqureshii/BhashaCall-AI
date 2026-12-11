@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BhashaCall AI</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#080e1b;color:white;
+ font-family:Arial,sans-serif;padding:22px;
+}
+header{text-align:center;padding:25px 0}
+.logo{font-size:48px}
+h1{font-size:29px;margin:8px}
+.sub{color:#9caac0;font-size:14px}
+.card{
+ background:#131e30;border:1px solid #293950;
+ border-radius:18px;padding:20px;margin:18px 0;
+}
+label{display:block;color:#b9c8da;margin:15px 0 8px}
+select{
+ width:100%;padding:15px;border-radius:10px;
+ background:#0b1423;color:white;border:1px solid #40516b;
+ font-size:16px;
+}
+button{
+ width:100%;padding:16px;border:0;border-radius:12px;
+ font-size:16px;font-weight:bold;margin-top:15px;
+ background:#2563eb;color:white;
+}
+.call{background:#16a34a}
+.note{font-size:12px;color:#9caac0;line-height:1.6}
+.status{text-align:center;color:#a5b4fc;margin:15px}
+footer{text-align:center;color:#8290a5;font-size:12px;margin-top:30px}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">🌍</div>
+ <h1>BhashaCall AI</h1>
+ <div class="sub">Speak Your Language. Understand Everyone.</div>
+</header>
+
+<div class="card">
+ <h3>📞 Live Language Translator</h3>
+
+ <label>Your Language</label>
+ <select id="mine">
+  <option>Hindi</option>
+  <option>English</option>
+  <option>Bengali</option>
+  <option>Tamil</option>
+  <option>Telugu</option>
+  <option>Marathi</option>
+  <option>Gujarati</option>
+  <option>Kannada</option>
+  <option>Malayalam</option>
+  <option>Punjabi</option>
+  <option>Urdu</option>
+  <option>Odia</option>
+  <option>Assamese</option>
+  <option>Kashmiri</option>
+  <option>Konkani</option>
+  <option>Manipuri</option>
+  <option>Nepali</option>
+  <option>Sindhi</option>
+  <option>Sanskrit</option>
+  <option>Bodo</option>
+  <option>Dogri</option>
+  <option>Santali</option>
+  <option>Maithili</option>
+ </select>
+
+ <label>Other Person's Language</label>
+ <select id="other">
+  <option>English</option>
+  <option>Hindi</option>
+  <option>Bengali</option>
+  <option>Tamil</option>
+  <option>Telugu</option>
+  <option>Marathi</option>
+  <option>Gujarati</option>
+  <option>Kannada</option>
+  <option>Malayalam</option>
+  <option>Punjabi</option>
+  <option>Urdu</option>
+  <option>Odia</option>
+  <option>Assamese</option>
+  <option>Kashmiri</option>
+  <option>Konkani</option>
+  <option>Manipuri</option>
+  <option>Nepali</option>
+  <option>Sindhi</option>
+  <option>Sanskrit</option>
+  <option>Bodo</option>
+  <option>Dogri</option>
+  <option>Santali</option>
+  <option>Maithili</option>
+ </select>
+
+ <button onclick="swap()">⇅ Swap Languages</button>
+</div>
+
+<div class="card">
+ <h3>🎙️ Translation Call</h3>
+ <div class="status" id="status">Ready to connect</div>
+ <button class="call" onclick="demo()">Start Translation Call</button>
+ <p class="note">
+ This is the first interface prototype. Real phone calling,
+ live voice translation and audio connection will be added
+ in later development stages.
+ </p>
+</div>
+
+<footer>
+ BhashaCall AI · Free Project · Version 1.0
+</footer>
+
+<script>
+function swap(){
+ let a=document.getElementById("mine");
+ let b=document.getElementById("other");
+ let x=a.value;
+ a.value=b.value;
+ b.value=x;
+}
+function demo(){
+ document.getElementById("status").innerText=
+ "Calling system is under development";
+}
+</script>
+</body>
+</html>
